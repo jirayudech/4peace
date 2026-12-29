@@ -29,6 +29,7 @@ Workers should help choose and evaluate automation. Prioritize removing unsafe o
 - [Contributing and review process](CONTRIBUTING.md)
 - [Community code of conduct](CODE_OF_CONDUCT.md)
 - [Proposed governance](GOVERNANCE.md)
+- [AI Charity Charter — eligibility and transferable principles (English / Thai)](governance/AI-CHARITY-CHARTER.md)
 - [Security and privacy](SECURITY.md)
 - [Localization](LOCALIZATION.md)
 - [Challenge proposal template](.github/ISSUE_TEMPLATE/challenge-proposal.md)
