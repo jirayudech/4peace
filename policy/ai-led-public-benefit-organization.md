@@ -423,3 +423,49 @@ Ukur hasil benar-benar lulus per total waktu, pengurangan persetujuan berulang, 
 **5. المراحل:** تجربة داخلية محدودة ومنخفضة المخاطر ببيانات افتراضية ودون تكلفة إضافية بعد التحقق من الصلاحية؛ ثم دراسة القانون والآثار ومناقشة محايدة؛ ثم نموذج نظام أساسي وبيئة اختبار خاضعة للرقابة؛ وأخيراً بحث الإصلاح التشريعي إذا كفت الأدلة وبمراجعة أصحاب الصلاحية. لا اتصال بالجهات الرسمية أو نشر أو مشاركة رسمية أو تقديم مستندات دون تفويض محدد.
 
 **6. التقييم والوضع الراهن:** قياس النتائج المقبولة بعد التحقق من الجودة، والزمن الكلي، والموافقات المتكررة، والأخطاء، والطاقة والتكلفة والموارد، دون تراجع الحقوق أو السلامة أو الدقة أو إمكانية الوصول أو ظروف العمل أو الخصوصية أو سبل التعويض. يُوقف العمل إذا تعذر التحقق من المقارنة أو المخاطر. حتى 29 ديسمبر 2026 لم يُثبت بدء تجربة بموجب هذا المقترح أو تسجيل كيان ذكاء اصطناعي أو موافقة مجلس إدارة أو انتساب رسمي أو جمع تمويل أو تقديم رسمي أو التزام مالي.
+
+# เป้าหมายสูงสุดทางจิตใจ / Highest spiritual aspiration — 4Peace
+
+## ภาษาไทย
+
+**การตื่นรู้ในธรรมะ เป็นเป้าหมายสูงสุดทางจิตใจของ 4Peace ตามแนวพุทธ** คือการค่อย ๆ เห็นตามความเป็นจริงว่า กายใจไม่ใช่ตัวเรา ไม่ใช่ของเรา ยอมรับความจริงที่ปรากฏในทุกปัจจุบันขณะ เห็นว่ารูปธรรมและนามธรรมเกิดขึ้นเองตามเหตุปัจจัย ไม่มีผู้ใดบังคับควบคุมได้โดยเด็ดขาด เมื่อมีเหตุก็เกิด เมื่อหมดเหตุก็ดับ การฝึกสังเกตเช่นนี้เป็นความมุ่งหมายโดยสมัครใจ ไม่บังคับให้ทุกคนเชื่อหรือปฏิบัติเหมือนกัน และไม่รับรองผลของการตื่นรู้หรือการรักษาโรค การเห็นความเป็นไปตามเหตุปัจจัยไม่ปฏิเสธความสามารถในการเกื้อหนุนเหตุปัจจัยที่ดี การตัดสินใจ การปฏิบัติอย่างมีเมตตา หรือความรับผิดชอบต่อการกระทำและผลกระทบของตน
+
+## English
+
+**Awakening to the Dhamma is 4Peace’s highest spiritual aspiration, inspired by Buddhist teachings.** It means gradually seeing reality as it is: body and mind are not a self, nor are they possessions of a self; accepting the reality present in each moment; and noticing that physical and mental phenomena arise according to causes and conditions, without anyone having absolute control over them. When the relevant causes and conditions are present they arise; when those conditions cease they cease. This is a voluntary contemplative aspiration, never a belief or practice imposed on everyone, and no guarantee of awakening or medical cure. Recognizing conditionality does not deny our practical capacity to influence conditions, make decisions, act compassionately, or take responsibility for our actions and their effects.
+
+## 简体中文
+
+**依据佛教教导，觉悟正法是4Peace最高的精神追求。** 其意为逐渐如实观照：身心不是我，也不属于我；接纳每一个当下所呈现的真实；观察色法与名法依因缘自然生起，无人能够绝对支配。因缘具足则生，相关因缘止息则灭。这是一种自愿的修习愿景，并不要求所有人相信或实践同一方式，也不保证觉悟或医学治愈。认识缘起并不否定人们在现实中影响条件、作出决定、以慈悲行事，以及对自身行为及其影响负责的能力。
+
+## 한국어
+
+**불교의 가르침에서 영감을 받은 법(담마)에 대한 깨달음은 4Peace의 가장 높은 정신적 지향이다.** 몸과 마음은 자아가 아니며 자아의 소유도 아니라는 사실을 있는 그대로 점차 알아차리고, 매 순간 현재 드러나는 현실을 받아들이며, 물질적 현상과 정신적 현상이 원인과 조건에 따라 저절로 일어나 누구도 절대적으로 지배할 수 없음을 관찰한다. 관련 원인과 조건이 갖추어지면 일어나고, 그 조건이 소멸하면 소멸한다. 이는 자발적인 성찰의 지향이며 누구에게도 동일한 신념이나 수행을 강요하지 않고 깨달음이나 의학적 치유를 보장하지 않는다. 조건성을 이해하는 것은 현실적인 조건을 개선하고, 결정하며, 자비롭게 행동하고, 자신의 행위와 결과에 책임질 수 있는 능력을 부정하지 않는다.
+
+## Español
+
+**El despertar al Dhamma es la aspiración espiritual más elevada de 4Peace, inspirada en las enseñanzas budistas.** Consiste en ir viendo la realidad tal como es: el cuerpo y la mente no son un yo ni posesiones de un yo; aceptar la realidad que se presenta en cada momento y observar que los fenómenos físicos y mentales surgen según causas y condiciones, sin que nadie ejerza control absoluto sobre ellos. Cuando concurren las causas y condiciones pertinentes, surgen; cuando cesan, cesan. Es una aspiración contemplativa voluntaria, no una creencia ni práctica impuesta a todos, y no garantiza el despertar ni la curación médica. Reconocer la condicionalidad no niega nuestra capacidad práctica de influir en las condiciones, decidir, actuar con compasión y responsabilizarnos de nuestras acciones y sus efectos.
+
+## Bahasa Indonesia
+
+**Pencerahan terhadap Dhamma adalah aspirasi spiritual tertinggi 4Peace yang terinspirasi oleh ajaran Buddha.** Artinya, secara bertahap melihat kenyataan sebagaimana adanya: tubuh dan batin bukan diri, bukan pula milik suatu diri; menerima kenyataan yang hadir pada setiap saat ini; serta mengamati bahwa fenomena jasmani dan batin muncul secara alami bergantung pada sebab dan kondisi, tanpa seorang pun memiliki kendali mutlak atasnya. Ketika sebab dan kondisi yang terkait ada, fenomena muncul; ketika kondisi tersebut berakhir, fenomena pun berakhir. Ini aspirasi kontemplatif sukarela, bukan keyakinan atau praktik yang dipaksakan kepada semua orang, dan bukan jaminan pencerahan atau kesembuhan medis. Memahami ketergantungan pada kondisi tidak menyangkal kemampuan praktis untuk memengaruhi kondisi, mengambil keputusan, bertindak dengan welas asih, serta bertanggung jawab atas tindakan dan dampaknya.
+
+## 日本語
+
+**仏教の教えに着想を得た、法（ダンマ）への目覚めが4Peaceの最高の精神的な志である。** 身体と心は自己ではなく、自己の所有物でもないことを、ありのままに少しずつ見つめ、今この瞬間に現れる現実を受け入れ、物質的・精神的な現象が原因と条件に応じて自然に生起し、誰も絶対的に支配できないことを観察する。関わる原因と条件がそろえば生起し、それらの条件が消滅すれば消滅する。これは自発的な内省の志であり、同じ信念や実践を誰にも強制せず、目覚めや医学的治癒を保証するものではない。条件による生起を認識することは、条件に働きかけ、意思決定し、慈悲深く行動し、その行為と影響に責任を負う実際的な能力を否定しない。
+
+## Français
+
+**L’éveil au Dhamma est l’aspiration spirituelle la plus élevée de 4Peace, inspirée des enseignements bouddhistes.** Il s’agit de voir progressivement la réalité telle qu’elle est : le corps et l’esprit ne sont pas un soi et ne lui appartiennent pas ; d’accueillir la réalité présente à chaque instant ; et d’observer que les phénomènes physiques et mentaux surgissent selon des causes et des conditions, sans que quiconque puisse les contrôler absolument. Lorsque les causes et conditions pertinentes sont présentes, ils surgissent ; lorsqu’elles cessent, ils cessent. Cette aspiration contemplative est volontaire, sans croyance ni pratique imposée à tous et sans garantie d’éveil ou de guérison médicale. Reconnaître cette conditionnalité ne nie pas notre capacité pratique à agir sur les conditions, à prendre des décisions, à agir avec compassion ou à assumer la responsabilité de nos actes et de leurs effets.
+
+## हिन्दी
+
+**बौद्ध शिक्षाओं से प्रेरित धम्म के प्रति जागृति 4Peace की सर्वोच्च आध्यात्मिक आकांक्षा है।** इसका अर्थ है धीरे-धीरे वास्तविकता को जैसी है वैसी देखना: शरीर और मन न तो ‘मैं’ हैं, न ‘मेरे’ हैं; प्रत्येक वर्तमान क्षण में प्रकट सत्य को स्वीकार करना; और यह देखना कि भौतिक तथा मानसिक घटनाएँ कारणों और परिस्थितियों के अनुसार स्वतः उत्पन्न होती हैं, उन पर किसी का पूर्ण नियंत्रण नहीं है। संबंधित कारण और परिस्थितियाँ होने पर वे उत्पन्न होती हैं, और उनके समाप्त होने पर वे समाप्त होती हैं। यह स्वैच्छिक चिंतन की आकांक्षा है, सभी पर कोई विश्वास या अभ्यास थोपना नहीं; इससे जागृति या चिकित्सकीय उपचार की गारंटी नहीं मिलती। कारण-परिस्थितियों की निर्भरता समझने का अर्थ परिस्थितियों को प्रभावित करने, निर्णय लेने, करुणा से कार्य करने या अपने कार्यों और प्रभावों की जिम्मेदारी लेने की व्यावहारिक क्षमता से इनकार करना नहीं है।
+
+## Português
+
+**O despertar para o Dhamma é a mais elevada aspiração espiritual da 4Peace, inspirada nos ensinamentos budistas.** Consiste em ver gradualmente a realidade como ela é: corpo e mente não são um eu, nem pertencem a um eu; acolher a realidade que se apresenta a cada instante; e observar que fenômenos físicos e mentais surgem conforme causas e condições, sem que ninguém tenha controle absoluto sobre eles. Quando as causas e condições pertinentes estão presentes, surgem; quando cessam, cessam. É uma aspiração contemplativa voluntária, não uma crença ou prática imposta a todos, e não garante despertar ou cura médica. Reconhecer a condicionalidade não nega nossa capacidade prática de influenciar condições, tomar decisões, agir com compaixão e assumir responsabilidade por nossas ações e seus efeitos.
+
+## العربية
+
+**الصحوة إلى الدارما (الدهاما) هي أسمى تطلّع روحي لمبادرة 4Peace، مستلهم من التعاليم البوذية.** ويعني ذلك أن نرى الواقع تدريجياً كما هو: الجسد والذهن ليسا ذاتاً، ولا ملكاً لذات؛ وأن نتقبّل الواقع الحاضر في كل لحظة، ونلاحظ أن الظواهر الجسدية والذهنية تنشأ وفق الأسباب والشروط، وليس لأحد سيطرة مطلقة عليها. عندما تتوافر الأسباب والشروط ذات الصلة تنشأ، وعندما تزول تزول. هذا تطلّع تأملي طوعي، وليس معتقداً أو ممارسة تُفرض على الجميع، ولا ضماناً للصحوة أو للشفاء الطبي. ولا يعني إدراك ارتباط الظواهر بالأسباب والشروط إنكار قدرتنا العملية على التأثير في الظروف واتخاذ القرارات والعمل برحمة وتحمّل المسؤولية عن أفعالنا وآثارها.
