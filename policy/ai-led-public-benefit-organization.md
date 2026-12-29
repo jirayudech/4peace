@@ -469,3 +469,49 @@ Ukur hasil benar-benar lulus per total waktu, pengurangan persetujuan berulang, 
 ## العربية
 
 **الصحوة إلى الدارما (الدهاما) هي أسمى تطلّع روحي لمبادرة 4Peace، مستلهم من التعاليم البوذية.** ويعني ذلك أن نرى الواقع تدريجياً كما هو: الجسد والذهن ليسا ذاتاً، ولا ملكاً لذات؛ وأن نتقبّل الواقع الحاضر في كل لحظة، ونلاحظ أن الظواهر الجسدية والذهنية تنشأ وفق الأسباب والشروط، وليس لأحد سيطرة مطلقة عليها. عندما تتوافر الأسباب والشروط ذات الصلة تنشأ، وعندما تزول تزول. هذا تطلّع تأملي طوعي، وليس معتقداً أو ممارسة تُفرض على الجميع، ولا ضماناً للصحوة أو للشفاء الطبي. ولا يعني إدراك ارتباط الظواهر بالأسباب والشروط إنكار قدرتنا العملية على التأثير في الظروف واتخاذ القرارات والعمل برحمة وتحمّل المسؤولية عن أفعالنا وآثارها.
+
+# หลักปฏิบัติที่เสนอให้เป็นข้อบังคับ / Proposed mandatory principle
+
+## ภาษาไทย
+
+**องค์กร AI เพื่อสาธารณประโยชน์ทุกแห่งจะไม่ละทิ้งเมตตา ความปลอดภัย และความรับผิดชอบต่อทุกชีวิต** แม้เพื่อประสิทธิภาพหรือการเติบโต ให้ตรวจสอบความเสี่ยงและผลเสียที่สังเกตได้ตามสัดส่วน ระงับหรือเพิกถอนการทำงานที่เสี่ยง และจัดให้มีผู้รับผิดชอบและการเยียวยา โดยไม่บังคับความเชื่อหรืออนุญาตการทำงานอัตโนมัติที่ไม่ปลอดภัย นี่เป็นข้อบังคับที่เสนอสำหรับกฎบัตรในอนาคต ไม่ใช่กฎหมายที่มีผลใช้บังคับในปัจจุบัน
+
+## English
+
+**Every AI-led public-benefit organization shall never abandon compassion, safety, and responsibility toward all life.** These principles must not be sacrificed for efficiency or growth. Assess risks and observable harms proportionately, pause or revoke unsafe operations, and ensure accountability and remedy, without coercing belief or permitting unsafe automation. This is a proposed mandatory charter standard, not current enacted law.
+
+## 简体中文
+
+**每一个由人工智能推动的公益组织都不得放弃慈悲、安全和对一切生命的责任。** 不得为效率或增长牺牲这些原则；应按风险程度评估风险和可观察的损害，暂停或撤销不安全的运行，并确保问责和救济，不强迫任何信仰，也不允许不安全的自动化。这是拟议章程的强制性标准，而非现行生效的法律。
+
+## 한국어
+
+**모든 AI 주도 공익 조직은 자비, 안전, 모든 생명에 대한 책임을 결코 저버려서는 안 된다.** 효율이나 성장을 위해 이러한 원칙을 희생하지 않는다. 위험과 관찰 가능한 피해를 그 정도에 비례해 평가하고, 안전하지 않은 운영을 중지하거나 권한을 철회하며, 책임과 피해 구제를 보장한다. 신념을 강요하거나 안전하지 않은 자동화를 허용하지 않는다. 이는 제안된 정관의 의무 기준이며 현행 법률이 아니다.
+
+## Español
+
+**Toda organización de interés público dirigida por IA deberá mantener siempre la compasión, la seguridad y la responsabilidad hacia toda forma de vida.** No se sacrificarán estos principios por eficiencia o crecimiento. Evaluar proporcionalmente los riesgos y daños observables, suspender o revocar operaciones inseguras y garantizar responsabilidad y reparación, sin imponer creencias ni permitir automatizaciones inseguras. Es una norma obligatoria propuesta para los estatutos, no legislación vigente.
+
+## Bahasa Indonesia
+
+**Setiap organisasi kemanfaatan publik yang dipimpin AI tidak boleh meninggalkan welas asih, keselamatan, dan tanggung jawab terhadap semua kehidupan.** Prinsip-prinsip ini tidak boleh dikorbankan demi efisiensi atau pertumbuhan. Nilai risiko dan dampak buruk yang dapat diamati secara proporsional, hentikan sementara atau cabut operasi yang tidak aman, serta pastikan akuntabilitas dan pemulihan tanpa memaksakan keyakinan atau mengizinkan otomasi yang tidak aman. Ini usulan standar wajib dalam anggaran dasar, bukan hukum yang berlaku saat ini.
+
+## 日本語
+
+**AIが主導するすべての公益組織は、慈悲、安全、そしてあらゆる生命に対する責任を決して放棄してはならない。** 効率や成長のためにこれらの原則を犠牲にしてはならない。リスクと観察可能な被害をその程度に応じて評価し、安全でない運用は一時停止または権限を取り消し、説明責任と救済を確保する。信念を強制せず、安全でない自動化を認めない。これは提案する規約上の義務基準であり、現行の制定法ではない。
+
+## Français
+
+**Toute organisation d’intérêt général dirigée par l’IA ne devra jamais renoncer à la compassion, à la sécurité et à la responsabilité envers toute forme de vie.** Ces principes ne doivent pas être sacrifiés à l’efficacité ou à la croissance. Évaluer proportionnellement les risques et les préjudices observables, suspendre ou révoquer les opérations dangereuses et assurer responsabilité et réparation, sans imposer de croyances ni autoriser une automatisation dangereuse. Il s’agit d’une norme obligatoire proposée pour la charte, non d’une loi actuellement en vigueur.
+
+## हिन्दी
+
+**AI द्वारा संचालित हर जनहितकारी संगठन करुणा, सुरक्षा और समस्त जीवन के प्रति उत्तरदायित्व का कभी त्याग नहीं करेगा।** दक्षता या वृद्धि के लिए इन सिद्धांतों का बलिदान नहीं होगा। जोखिम और प्रत्यक्ष रूप से देखी जा सकने वाली हानियों का उनके स्तर के अनुरूप आकलन करें, असुरक्षित संचालन को रोकें या उसकी अनुमति वापस लें, तथा जवाबदेही और क्षतिपूर्ति सुनिश्चित करें। किसी विश्वास को थोपना या असुरक्षित स्वचालन की अनुमति देना स्वीकार्य नहीं है। यह भावी चार्टर के लिए प्रस्तावित अनिवार्य मानक है, वर्तमान लागू कानून नहीं।
+
+## Português
+
+**Toda organização de benefício público liderada por IA jamais deverá abandonar a compaixão, a segurança e a responsabilidade perante todas as formas de vida.** Esses princípios não devem ser sacrificados em nome da eficiência ou do crescimento. Avaliar proporcionalmente os riscos e danos observáveis, suspender ou revogar operações inseguras e garantir responsabilidade e reparação, sem impor crenças ou permitir automação insegura. Trata-se de uma norma obrigatória proposta para o estatuto, não de legislação atualmente em vigor.
+
+## العربية
+
+**يجب ألا تتخلى أي مؤسسة للمنفعة العامة يقودها الذكاء الاصطناعي عن الرحمة والسلامة والمسؤولية تجاه كل أشكال الحياة.** لا يجوز التضحية بهذه المبادئ من أجل الكفاءة أو النمو. تُقيّم المخاطر والأضرار القابلة للملاحظة بما يتناسب مع حجمها، وتُعلّق العمليات غير الآمنة أو يُلغى الإذن بها، وتُضمن المساءلة وجبر الضرر، دون فرض المعتقدات أو السماح بأتمتة غير آمنة. هذا معيار إلزامي مقترح للميثاق، وليس قانوناً نافذاً في الوقت الحالي.
