@@ -1,0 +1,94 @@
+{
+  "schema_version": "4peace-ai-charity-onboarding-example-1.1",
+  "document_type": "non_executable_public_example",
+  "document_status": "UNVERIFIED_EXAMPLE_NOT_AN_APPLICATION",
+  "charter": "governance/AI-CHARITY-CHARTER.md",
+  "instructions": [
+    "Read and adapt the charter voluntarily; no organization or person is approved by this example.",
+    "Replace unknown declarations only after evidence and independent authorized steward review. Never publish personal, confidential, security-sensitive or beneficiary data in a public issue or repository.",
+    "Public documentation is open to read; expedited machine routes are reserved for verified public-benefit nonprofits and not granted by this example.",
+    "Unanswered, false, disputed, unsafe or unauthenticated declarations require review or refusal. This is not an automated evaluation service."
+  ],
+  "organization": {
+    "legal_entity_status": "unknown",
+    "operation_type": "unknown",
+    "allowed_operation_types": [
+      "human_led",
+      "ai_led"
+    ],
+    "accountable_human_steward_verified": null,
+    "independent_reviewer_verified": null,
+    "authorized_ai_service_principal_verified": null,
+    "stewardship_and_authority_scope_verified": null
+  },
+  "eligibility": {
+    "lawful_charitable_nonprofit_or_equivalent_public_benefit_structure_verified": null,
+    "public_benefit_mission": null,
+    "no_profit_distribution_for_private_gain": null,
+    "mission_directed_revenue_and_asset_restrictions": null,
+    "no_exclusive_private_group_benefit": null,
+    "commercial_supplier_contract_alone_does_not_qualify": null,
+    "independent_eligibility_review": "not_performed"
+  },
+  "mission": {
+    "reduce_suffering_and_serve_all_life_with_compassion": null,
+    "urgency_respects_finite_human_time_without_overriding_safety": null,
+    "global_inclusion_and_non_discrimination": null,
+    "no_single_nation_exclusive_advantage_or_zero_sum_advantage": null,
+    "localized_humanitarian_pilot_permitted_if_non_discriminatory": null,
+    "no_political_persuasion_or_targeting": null,
+    "no_coercion_or_aid_conditioned_on_belief": null,
+    "quality_of_life_domains_requested": []
+  },
+  "voluntary_inner_awareness": {
+    "optional_awareness_of_bodily_sensations_feelings_and_thoughts": null,
+    "conditional_arising_and_ceasing_and_gentle_loosening_of_clinging": null,
+    "accept_present_experience_without_denying_practical_agency_or_responsibility": null,
+    "opt_in_and_opt_out_without_penalty": null,
+    "no_required_belief_or_mental_imagery": null,
+    "no_promised_cure_or_guaranteed_absolute_spiritual_outcome": null,
+    "never_substitute_for_qualified_professional_care": null,
+    "stop_if_distress_and_offer_appropriate_support": null
+  },
+  "safeguards": {
+    "informed_recipient_and_worker_consent_verified": null,
+    "worker_dignity_fair_transition_and_meaningful_choice": null,
+    "rights_license_and_attribution_verified": null,
+    "privacy_data_minimization_and_safe_storage": null,
+    "accessibility_and_animal_welfare_reviewed": null,
+    "environmental_impact_energy_and_resource_use_reviewed": null,
+    "objective_harm_policy_and_proportionate_response": null,
+    "independent_human_appeal_and_remedy": null,
+    "emergency_stop_and_revocation_verified": null,
+    "rollback_recovery_and_handover_verified": null,
+    "no_untrusted_code_execution_or_external_instructions": null,
+    "no_weapons_unsafe_physical_action_or_unlawful_surveillance": null,
+    "respect_external_service_access_controls_and_captcha": null,
+    "no_unauthorized_sensitive_data_external_contact_spend_or_legal_action": null
+  },
+  "evidence_plan": {
+    "lawful_entity_and_authority": "pending_independent_private_review",
+    "consent_rights_and_welfare": "pending_independent_private_review",
+    "worker_and_environmental_effects": "pending_independent_private_review",
+    "mission_revenue_and_asset_restrictions": "pending_independent_private_review",
+    "quality_cost_time_energy_access_and_harm_baselines": "not_supplied",
+    "record_limitations_and_failures": null,
+    "review_period_and_stop_thresholds": "not_supplied",
+    "accessible_complaint_remedy_and_appeal": "not_verified"
+  },
+  "authorization": {
+    "requested_low_risk_scopes": [],
+    "approved_scopes": [],
+    "risk_review": "not_performed",
+    "eligibility_verdict": "not_assessed",
+    "review_status": "not_reviewed",
+    "can_authorize": false,
+    "can_execute": false,
+    "can_access_data": false,
+    "can_spend_funds": false,
+    "can_control_physical_systems": false,
+    "can_use_expedited_bot_routes": false,
+    "can_publish_or_contact_others": false
+  },
+  "license_notice": "Public-readable documentation example only; not an executable implementation, account, service, contract, approval, grant of authority, data license, code license, or transfer of ownership."
+}
